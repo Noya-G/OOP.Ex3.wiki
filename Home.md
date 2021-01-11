@@ -6,7 +6,7 @@
 Here you will find a further explanation of the project :
 
 - Every folder, every class and every function within the classes.
-- Comparison table of our code, Networkx module code and previous Java graph codes of the following:
+- Comparison table of our code, Python's Networkx module code and previous Java graph codes of the following:
     - Dijkstra's shortest path
     - Connected Components
     - Connected Components for a specific vertex
@@ -17,7 +17,7 @@ Here you will find a further explanation of the project :
 So.. let's get started!
 ## Instructions
 
-    Requirements: this project runs on python. So if you don't have it you cannot run the program
+- Requirements: a Computer and [Python](https://www.python.org/downloads/) installed.
 
 1) If you have a git bash installed just write down - 
 ```
