@@ -3,6 +3,12 @@ In this section you will find an explanation of the Dijkstra's Shortest path pro
 
 ## Let's get started!
 
+In our assignment we faced and were asked to find a solution finding the shortest path on a directed weighted graph.
+ 
+As we know - in graph theory, the shortest path problem is the problem of finding a path between two vertices (or nodes) in a graph (or a directed weighted graph) such that the additional of the weights of its constituent edges is minimized.
+
+in addition - The problem of finding the shortest path between two intersections on a road map may be modeled as a special case of the shortest path problem in graphs, where the vertices correspond to intersections and the edges correspond to road segments, each weighted by the length of the segment.
+
 
 ### _**Dijkstra's Shortest-Path algorithm:**_
    
