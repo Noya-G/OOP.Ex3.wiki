@@ -42,7 +42,7 @@ open cmd/powershell in the folder you've downloaded the project and run
 python Ex3_main.py
 ```
 
-3) And then finally - hit the enter key and enjoy the view ;)
+3) And then finally - hit the 'Enter' key and enjoy the view ;)
 
 ![](https://imgur.com/dehl8NA.png)
 
