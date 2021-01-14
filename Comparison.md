@@ -14,7 +14,13 @@ The data will be shown in a *Markdown* table and in a graph, there is *.xlsx* fi
 
 
 ***
-TIME COMPLEXITY REPORT
+## TIME COMPLEXITY CHART
+
+![](https://imgur.com/68tVHCt.png)
+
+
+
+## TIME COMPLEXITY TABLE
 
 G_10_80_1							
 | METHOD | PYTHON | PYTHON - NetworkX | JAVA |
@@ -59,4 +65,3 @@ G_30000_240000_1
 |connected_components|135.35925483703613 seconds|0.338731527328491 seconds|	530.979 seconds|
 
 
-![](https://imgur.com/68tVHCt.png)
